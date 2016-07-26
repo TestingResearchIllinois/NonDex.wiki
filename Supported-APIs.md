@@ -1,26 +1,26 @@
 # java.util.HashMap
-* entrySet()
-* keySet()
-* values()
-* toString()
+* entrySet
+* keySet
+* values
+* toString
 
 # java.util.WeakHashMap
-* entrySet()
-* keySet()
-* values()
-* toString()
+* entrySet
+* keySet
+* values
+* toString
 
 # java.util.IdentityHashMap
-* entrySet()
-* keySet()
-* values()
-* toString()
+* entrySet
+* keySet
+* values
+* toString
 
 # java.util.concurrent.ConcurrentHashMap
-* entrySet()
-* keySet()
-* values()
-* toString()
+* entrySet
+* keySet
+* values
+* toString
 
 # java.lang.Method
 * getExceptionTypes
