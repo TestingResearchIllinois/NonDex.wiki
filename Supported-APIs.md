@@ -1,62 +1,253 @@
-# java.util.HashMap
-* entrySet
-* keySet
-* values
-* toString
+<table>
+    <tr>
+      <th>Class Name</th>
 
-# java.util.WeakHashMap
-* entrySet
-* keySet
-* values
-* toString
+      <th>Method Name</th>
+    </tr>
 
-# java.util.IdentityHashMap
-* entrySet
-* keySet
-* values
-* toString
+    <tr>
+      <th><tt>java.util.HashMap</tt></th>
 
-# java.util.concurrent.ConcurrentHashMap
-* entrySet
-* keySet
-* values
-* toString
+      <td><tt>entrySet</tt></td>
+    </tr>
 
-# java.lang.Method
-* getExceptionTypes
-* getGenericExceptionTypes
-* getDeclaredAnnotations
-* getParameterAnnotations
+    <tr>
+      <td></td>
 
-# java.util.PriorityQueue
-* iterator
-* toArray
-* toString
+      <td><tt>keySet</tt></td>
+    </tr>
 
-# java.lang.Class
-* getDeclaredMethods
-* getClasses
-* getFields
-* getMethods
-* getConstructors
-* getDeclaredClasses
-* getDeclaredFields
-* getDeclaredMethods
-* getDeclaredConstructors
-* getAnnotations
-* getDeclaredAnnotations
+    <tr>
+      <td></td>
 
-# java.lang.reflect.Field
-* getAnnotationsByType
-* getDeclaredAnnotations
+      <td><tt>values</tt></td>
+    </tr>
 
-# java.io.File
-* list
-* listFiles
-* listRoots
+    <tr>
+      <td></td>
 
-# java.text.BreakIterator
-* getAvailableLocales
+      <td><tt>toString</tt></td>
+    </tr>
 
-# java.text.DateFormatSymbols
-* getZoneStrings
+    <tr>
+      <th><tt>java.util.WeakHashMap</tt></th>
+
+      <td><tt>entrySet</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>keySet</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>values</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>toString</tt></td>
+    </tr>
+
+    <tr>
+      <th><tt>java.util.IdentityHashMap</tt></th>
+
+      <td><tt>entrySet</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>keySet</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>values</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>toString</tt></td>
+    </tr>
+
+    <tr>
+      <th><tt>java.util.concurrent.ConcurrentHashMap</tt></th>
+
+      <td><tt>entrySet</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>keySet</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>values</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>toString</tt></td>
+    </tr>
+
+    <tr>
+      <th><tt>java.lang.Method</tt></th>
+
+      <td><tt>getExceptionTypes</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getGenericExceptionTypes</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getDeclaredAnnotations</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getParameterAnnotations</tt></td>
+    </tr>
+
+    <tr>
+      <th><tt>java.util.PriorityQueue</tt></th>
+
+      <td><tt>iterator</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>toArray</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>toString</tt></td>
+    </tr>
+
+    <tr>
+      <th><tt>java.lang.Class</tt></th>
+
+      <td><tt>getDeclaredMethods</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getClasses</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getFields</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getMethods</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getConstructors</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getDeclaredClasses</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getDeclaredFields</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getDeclaredMethods</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getDeclaredConstructors</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getAnnotations</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getDeclaredAnnotations</tt></td>
+    </tr>
+
+    <tr>
+      <th><tt>java.lang.reflect.Field</tt></th>
+
+      <td><tt>getAnnotationsByType</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>getDeclaredAnnotations</tt></td>
+    </tr>
+
+    <tr>
+      <th><tt>java.io.File</tt></th>
+
+      <td><tt>list</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>listFiles</tt></td>
+    </tr>
+
+    <tr>
+      <td></td>
+
+      <td><tt>listRoots</tt></td>
+    </tr>
+
+    <tr>
+      <th><tt>java.text.BreakIterator</tt></th>
+
+      <td><tt>getAvailableLocales</tt></td>
+    </tr>
+
+    <tr>
+      <th><tt>java.text.DateFormatSymbols</tt></th>
+
+      <td><tt>getZoneStrings</tt></td>
+    </tr>
+</table>
