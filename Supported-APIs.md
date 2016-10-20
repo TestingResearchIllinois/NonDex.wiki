@@ -56,6 +56,36 @@
         <td><tt>toString</tt></td>
     </tr>
     <tr valign="top">
+        <th rowspan="3"><tt>java.util.PriorityQueue</tt></th>
+        <td><tt>iterator</tt></td>
+    </tr>
+    <tr valign="top">
+        <td><tt>toArray</tt></td>
+    </tr>
+    <tr valign="top">
+        <td><tt>toString</tt></td>
+    </tr>
+    <tr valign="top">
+        <th rowspan="3"><tt>java.util.concurrent.DelayQueue</tt></th>
+        <td><tt>iterator</tt></td>
+    </tr>
+    <tr valign="top">
+        <td><tt>toArray</tt></td>
+    </tr>
+    <tr valign="top">
+        <td><tt>toString</tt></td>
+    </tr>
+    <tr valign="top">
+        <th rowspan="3"><tt>java.util.concurrent.PriorityBlockingQueue</tt></th>
+        <td><tt>iterator</tt></td>
+    </tr>
+    <tr valign="top">
+        <td><tt>toArray</tt></td>
+    </tr>
+    <tr valign="top">
+        <td><tt>toString</tt></td>
+    </tr>
+    <tr valign="top">
         <th rowspan="4"><tt>java.lang.Method</tt></th>
         <td><tt>getExceptionTypes</tt></td>
     </tr>
@@ -67,16 +97,6 @@
     </tr>
     <tr valign="top">
         <td><tt>getParameterAnnotations</tt></td>
-    </tr>
-    <tr valign="top">
-        <th rowspan="3"><tt>java.util.PriorityQueue</tt></th>
-        <td><tt>iterator</tt></td>
-    </tr>
-    <tr valign="top">
-        <td><tt>toArray</tt></td>
-    </tr>
-    <tr valign="top">
-        <td><tt>toString</tt></td>
     </tr>
     <tr valign="top">
         <th rowspan="11"><tt>java.lang.Class</tt></th>
